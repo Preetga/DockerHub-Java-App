@@ -9,6 +9,7 @@ pipeline {
     environment {
         IMAGE_NAME = 'preethamlmd/dockerhub-java-app'
         IMAGE_TAG = 'latest'
+        PATH+DOCKER = '/Users/preethamm/.docker/bin'
     }
 
     stages {
